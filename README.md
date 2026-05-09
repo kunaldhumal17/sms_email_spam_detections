@@ -29,7 +29,7 @@ The system performs:
 ✅ NLP based text preprocessing  
 ✅ TF-IDF vectorization  
 ✅ Machine Learning classification model  
-✅ Easy deployment using Streamlit/Flask  
+✅ Easy deployment using Streamlit
 ✅ Beginner friendly project structure  
 
 ---
@@ -125,11 +125,7 @@ streamlit run app.py
 
 ---
 
-## Flask
 
-```bash
-python app.py
-```
 
 ---
 
@@ -184,14 +180,12 @@ Metrics used:
 
 - Accuracy
 - Precision
-- Recall
-- F1 Score
 
 ---
 
 ## 7. Deployment
 
-Model deployed using Streamlit/Flask web interface.
+Model deployed using Render.
 
 ---
 
@@ -255,11 +249,6 @@ Spam Message 🚨
 You can deploy this project using:
 
 - Render
-- Railway
-- Hugging Face Spaces
-- Streamlit Cloud
-- AWS
-
 ---
 
 # 🧪 Requirements
@@ -272,7 +261,6 @@ numpy
 scikit-learn
 nltk
 streamlit
-flask
 ```
 
 ---
@@ -298,7 +286,7 @@ Steps to contribute:
 
 GitHub: https://github.com/kunaldhumal17
 
-LinkedIn: https://www.linkedin.com/
+LinkedIn: https://www.linkedin.com/kunaldhumal
 
 ---
 
