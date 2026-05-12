@@ -60,6 +60,7 @@ spam_message_or_not/
 ├── requirement.txt                # Dependencies
 ├── message_spam_detections.ipynb  # Training notebook
 ├── README.md
+├── dockerfile
 └── .gitignore
 ```
 
@@ -243,6 +244,27 @@ Spam Message 🚨
 - Add multilingual support
 
 ---
+
+🐳 Docker Setup
+
+This project also supports Docker for easy deployment and consistent development environments.
+
+1️⃣ Build Docker Image
+docker build -t kunaldhumal/kunaldhumal/spam-classifier .
+2️⃣ Run Docker Container
+docker run -p 8501:8501 kunaldhumal/spam-classifier 
+3️⃣ Open in Browser
+  Local URL: http://localhost:8501
+  Network URL: http://172.17.0.2:8501
+  External URL: http://106.66.29.228:8501
+
+
+4] push on hub docker.com
+    1] docker login
+    2] docker push kunaldhumal/spam-classifier
+    link:-https://hub.docker.com/r/kunaldhumal/spam-classifier
+    pull command :- docker pull kunaldhumal/spam-classifier
+
 
 # 🌐 Deployment
 
